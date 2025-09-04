@@ -1,0 +1,25 @@
+<!-- These jspf files are used to make it easier for us to write code without duplication and a lot of re-write. 
+		we just put the common stuff in a jspf file and then import the file wherever we need it.-->
+<!-- To know about what jspf files are in detail look at the notes  -->
+
+
+
+
+
+
+
+
+
+<!-- Everything inside the nav tags was taken from the github of the course. what this is doing is that it is making a us a navigation bar at the top pf the screen -->
+<nav class="navbar navbar-expand-md navbar-light bg-light mb-3 p-1">
+	<a class="navbar-brand m-1" href="https://courses.in28minutes.com">in28Minutes</a>
+	<div class="collapse navbar-collapse">
+		<ul class="navbar-nav">
+			<li class="nav-item"><a class="nav-link" href="/">Home</a></li>
+			<li class="nav-item"><a class="nav-link" href="/list-todos">Todos</a></li>
+		</ul>
+	</div>
+	<ul class="navbar-nav">
+		<li class="nav-item"><a class="nav-link" href="/logout">Logout</a></li>
+	</ul>	
+</nav>
